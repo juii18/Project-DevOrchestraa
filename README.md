@@ -253,14 +253,14 @@ devorchestra/
 
 ## 🤝 Team RoverXperts
 
-- **Vaishnavi Sambhaji Patil** - Team Leader
-- **Atharv Chandrashekar Joshi**
 - **Jui Prashant Inamdar**
+- **Vaishnavi Sambhaji Patil**
+- **Atharv Chandrashekar Joshi**
 - **Pratik Ramdas Bugade**
 
 ## 📞 Contact
 
-**Email**: vaishnavipatil9018@gmail.com  
+**Email**: juiinamdar18@gmail.com  
 **Event**: AutoDev Hackathon - Techfest 2025-26, IIT Bombay  
 **Team ID**: Auto-250312
 
